@@ -58,11 +58,11 @@ wiki link: https://github.com/Harish-Chandra95/icp-4/wiki/ICP-4
 
 ![](https://github.com/sai-kolla/ICP4-Assignment/blob/master/Documentation/Translator%20code%20page4.png)
 
-12 translator in emulator after execution
+12 After login execution and translator before execution
 
 ![](https://github.com/sai-kolla/ICP4-Assignment/blob/master/Documentation/translate%20page%20before%20execution.png)
 
-13 translator in emulator before execution
+13 translator in emulator after execution
 
 ![](https://github.com/sai-kolla/ICP4-Assignment/blob/master/Documentation/translate%20page%20after%20execution.png)
 
